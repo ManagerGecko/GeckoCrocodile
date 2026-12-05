@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img" aria-labelledby="title desc">
+  <title id="title">Gecko's Crocodiles Modellskizze</title>
+  <desc id="desc">Seitenansicht eines blockigen, grünen Krokodils. Es hat eine lange Schnauze, gelbe Augen, einen flachen Körper, vier kurze Beine und einen segmentierten Schwanz.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b6d59d" stroke-opacity=".045" stroke-width="1"/></pattern>
+    <linearGradient id="scale" x2="0" y2="1"><stop stop-color="#8ebd67"/><stop offset="1" stop-color="#5e8a47"/></linearGradient>
+    <linearGradient id="under" x2="0" y2="1"><stop stop-color="#d8cda7"/><stop offset="1" stop-color="#a89f7c"/></linearGradient>
+  </defs>
+  <rect width="900" height="410" fill="url(#grid)"/>
+  <ellipse cx="451" cy="349" rx="354" ry="25" fill="#07100a" opacity=".55"/>
+  <!-- far-side legs -->
+  <path d="M320 221h61v53h-13v37h-48v-40h-13v-34h13zm249 0h62v53h-14v37h-47v-40h-14v-34h13z" fill="#456a39" stroke="#263e2b" stroke-width="5"/>
+  <!-- tapered tail -->
+  <path d="M612 175h74l45 18h45l37 16 45 10-45 11-35 16h-46l-43 18h-76z" fill="url(#scale)" stroke="#2e4c32" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M690 184h34v20h-34zm70 24h38v20h-38zm-51 26h34v18h-34z" fill="#315439"/>
+  <path d="M735 193h30v15h-30zm-75 38h37v16h-37z" fill="#b1d17d"/>
+  <!-- torso and armored back -->
+  <path d="M302 142h310v33h39v72h-27v27H334v-24h-39l-23-33v-46z" fill="url(#scale)" stroke="#2e4d32" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M325 135h263v20h-23v20h-39v-17h-38v18h-39v-18h-39v18h-39v-18h-38v17h-31v-24h23z" fill="#31563a"/>
+  <path d="M344 144h25v12h-25zm77 0h27v12h-27zm78 0h27v12h-27z" fill="#9fc975"/>
+  <!-- pale belly -->
+  <path d="M318 245h324v32H346l-27-13z" fill="url(#under)" stroke="#655e45" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M370 248v25m44-25v27m45-27v27m46-27v27m46-27v27m45-27v25" stroke="#8c8669" stroke-width="3" opacity=".72"/>
+  <!-- near-side legs -->
+  <path d="M345 240h65v38h-13v51h-52v-43h-16v-31h16zm242 0h65v38h-14v51h-51v-43h-16v-31h16z" fill="#547d42" stroke="#2c4a31" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M335 328h63v13h-63zm242 0h63v13h-63z" fill="#304b32"/>
+  <path d="M350 275v24h13v-24m8 0v24h13v-24m208 0v24h13v-24m8 0v24h13v-24" stroke="#9abc70" stroke-width="5"/>
+  <!-- head, long upper snout -->
+  <path d="M320 155h-52l-20-19h-60l-18 17h-65l-22 20v33l18 18h82l20 20h96l29-21v-48z" fill="url(#scale)" stroke="#2e4d32" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M114 177h76v14h-76zm54-21h52v15h-52zm42 38h93v14h-93z" fill="#31543a"/>
+  <!-- jaw -->
+  <path d="M104 207h74l22 17h92l23-18v27l-28 22h-91l-19-20h-58l-20-13z" fill="url(#under)" stroke="#615b43" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M166 207l8 13m26-13l9 13m24-13l8 13m25-13l8 12" stroke="#e1d7b3" stroke-width="4"/>
+  <!-- eye ridges and eyes -->
+  <path d="M251 145h34v11h-8v13h-28z" fill="#34583b"/>
+  <rect x="258" y="150" width="16" height="15" fill="#e6c94e"/><rect x="268" y="150" width="6" height="15" fill="#171a13"/>
+  <path d="M237 136h36v8h-36z" fill="#477246"/>
+  <!-- nostrils and scale marks -->
+  <rect x="102" y="170" width="9" height="8" fill="#233928"/><rect x="145" y="163" width="7" height="7" fill="#31543a"/>
+  <path d="M300 177h14v11h-14zm-12 37h15v11h-15zm51-52h16v12h-16zm95 39h17v12h-17zm100-27h16v12h-16z" fill="#3d653e"/>
+  <path d="M302 190h10v7h-10zm73-35h9v7h-9zm96 15h9v7h-9zm-53-27h11v7h-11z" fill="#b2d27e"/>
+</svg>
