@@ -35,10 +35,6 @@ GitHub Pages stellt die Seite öffentlich im Internet bereit. Das Resourcepack l
 - Schwanzwelle und dezenter diagonaler Gang
 - Statische Strukturprüfung bestanden; die Ingame-Prüfung der zentrierten Fassung ist noch offen
 
-## Hinweis vor öffentlicher Veröffentlichung
-
-Die mitgelieferte Resourcepack-ZIP enthält Textur-/UV-Assets aus der bereitgestellten EMF_BUILD-Referenz. In dieser Referenz-ZIP war keine Lizenz angegeben. Bitte kläre die Nutzungsrechte für diese Assets, bevor du das Repository oder die Pack-ZIP öffentlich veröffentlichst. Dieses Paket fügt selbst keine Lizenz hinzu.
-
 ## Veröffentlichung
 
 - [GitHub Pages: Source konfigurieren](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
